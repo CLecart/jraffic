@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.paint.Color?>
+<StackPane xmlns="http://javafx.com/javafx/8.0.171" fx:controller="app.RoadController" xmlns:fx="http://javafx.com/fxml/1"
+prefWidth="800" prefHeight="800" style="-fx-background-color: linear-gradient(to bottom, #2e7d32, #55b33b, #3ac123, #1f601a);">
+    <Pane fx:id="intersectionPane">
+    
+        <!-- Buildings with realistic styling -->
+        <!-- Office Building 1 (Northwest) -->
+        <Rectangle x="30" y="30" width="120" height="180" style="-fx-fill: linear-gradient(to bottom, #8B0000, #FF6347); -fx-stroke: #5a1a1a; -fx-stroke-width: 2;"/>
+        <Rectangle x="40" y="40" width="15" height="15" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="125" y="40" width="15" height="15" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="40" y="80" width="15" height="15" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="125" y="80" width="15" height="15" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="40" y="120" width="15" height="15" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="125" y="120" width="15" height="15" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="40" y="160" width="15" height="15" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="125" y="160" width="15" height="15" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+
+        <!-- Office Building 2 (North-Center) -->
+        <Rectangle x="170" y="20" width="90" height="140" style="-fx-fill: linear-gradient(to bottom, #2E2E2E, #555555); -fx-stroke: #1C1C1C; -fx-stroke-width: 2;"/>
+        <Rectangle x="180" y="40" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="238" y="40" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="180" y="70" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="238" y="70" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="180" y="100" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="238" y="100" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        
+        <!-- Office Building 3 (Northeast) -->
+        <Rectangle x="520" y="40" width="140" height="160" style="-fx-fill: linear-gradient(to bottom, #CCCCCC, #AAAAAA); -fx-stroke: #888888; -fx-stroke-width: 2;"/>
+        <Text X="578" Y="70" text="Z01" style="-fx-fill: blue; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Text X="582" Y="90" text="C3" style="-fx-fill: black; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Rectangle x="530" y="50" width="16" height="16" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="634" y="50" width="16" height="16" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="530" y="90" width="16" height="16" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="634" y="90" width="16" height="16" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="530" y="130" width="16" height="16" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="634" y="130" width="16" height="16" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="530" y="170" width="16" height="16" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="634" y="170" width="16" height="16" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Line startX="642" startY="180" endX="642" endY="185" style="-fx-stroke: rgba(0,0,0,0.6); -fx-stroke-width: 2;"/>
+        <Circle centerX="642" centerY="179" radius="3"/>
+        <Text X="638" Y="190" text="§" rotate="90" style="-fx-fill: black; -fx-font-size: 16; -fx-font-weight: bold;"/>
+
+        <!-- Apartment Building 4 (Far Northeast) -->
+        <Rectangle x="680" y="80" width="90" height="120" style="-fx-fill: linear-gradient(to bottom, #1E3C72, #2A5298); -fx-stroke: #142850; -fx-stroke-width: 2;"/>
+        <Rectangle x="690" y="90" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="748" y="90" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="690" y="120" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="748" y="120" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="690" y="150" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="748" y="150" width="12" height="12" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        
+        <!-- Office Building 5 (Southwest) -->
+        <Rectangle x="30" y="580" width="130" height="170" style="-fx-fill: linear-gradient(to bottom, #f5f5f0, #c0c8c0); -fx-stroke: #1C1C1C; -fx-stroke-width: 2;"/>
+        <Rectangle x="42" y="590" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="136" y="590" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="42" y="630" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="136" y="630" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="42" y="670" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="136" y="670" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="42" y="710" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="136" y="710" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+
+        <!-- Retail Building 6 (South-Center) -->
+        <Rectangle x="185" y="605" width="100" height="150" style="-fx-fill: linear-gradient(to bottom, #7a7a7a, #4d4d4d); -fx-stroke: #333333; -fx-stroke-width: 2;"/>
+        <Rectangle x="195" y="615" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="262" y="615" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="195" y="655" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="262" y="655" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="195" y="695" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="262" y="695" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        
+        <!-- High-rise Building 7 (Southeast) -->
+        <Rectangle x="540" y="590" width="120" height="140" style="-fx-fill: linear-gradient(to bottom, #4a90e2, #357ABD, #2a5d8f); -fx-stroke: #1f3b5a; -fx-stroke-width: 2;"/>
+        <Rectangle x="550" y="600" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="636" y="600" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="550" y="640" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="636" y="640" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="550" y="680" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="636" y="680" width="14" height="14" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        
+        <!-- Apartment Building 8 (Far Southeast) -->
+        <Rectangle x="680" y="620" width="100" height="130" style="-fx-fill: linear-gradient(to bottom, #e27d60, #c0392b, #7a1f1b); -fx-stroke: #5a1410; -fx-stroke-width: 2;"/>
+        <Rectangle x="690" y="630" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="757" y="630" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="690" y="670" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="757" y="670" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        <Rectangle x="690" y="710" width="13" height="13" style="-fx-fill: #ffeb3b; -fx-stroke: #f57f17;"/>
+        
+        <!-- Main Roads with realistic asphalt texture (100px width) -->
+        <!-- Vertical road (North-South) -->
+        <Rectangle x="350" y="0" width="100" height="800" style="-fx-fill: linear-gradient(to right, #2c2c2c, #3a3a3a, #2c2c2c); -fx-stroke: #555; -fx-stroke-width: 2;"/>
+        
+        <!-- Horizontal road (East-West) -->
+        <Rectangle x="0" y="350" width="800" height="100" style="-fx-fill: linear-gradient(to bottom, #2c2c2c, #3a3a3a, #2c2c2c); -fx-stroke: #555; -fx-stroke-width: 2;"/>
+        
+        <!-- Sidewalks -->
+        <Rectangle x="330" y="0" width="20" height="350" style="-fx-fill: #666; -fx-stroke: #888;"/>
+        <Rectangle x="450" y="0" width="20" height="350" style="-fx-fill: #666; -fx-stroke: #888;"/>
+        <Rectangle x="330" y="450" width="20" height="350" style="-fx-fill: #666; -fx-stroke: #888;"/>
+        <Rectangle x="450" y="450" width="20" height="350" style="-fx-fill: #666; -fx-stroke: #888;"/>
+        <Rectangle x="0" y="330" width="350" height="20" style="-fx-fill: #666; -fx-stroke: #888;"/>
+        <Rectangle x="450" y="330" width="350" height="20" style="-fx-fill: #666; -fx-stroke: #888;"/>
+        <Rectangle x="0" y="450" width="350" height="20" style="-fx-fill: #666; -fx-stroke: #888;"/>
+        <Rectangle x="450" y="450" width="350" height="20" style="-fx-fill: #666; -fx-stroke: #888;"/>
+        
+        <!-- Lane dividers with dashed lines -->
+        <!-- Vertical road lane divider -->
+        <Line startX="400" startY="0" endX="400" endY="300" stroke="#ffeb3b" strokeWidth="2" strokeDashArray="15,10"/>
+        <Line startX="400" startY="500" endX="400" endY="800" stroke="#ffeb3b" strokeWidth="2" strokeDashArray="15,10"/>
+
+        <!-- Horizontal road lane divider -->
+        <Line startX="0" startY="400" endX="300" endY="400" stroke="#ffeb3b" strokeWidth="2" strokeDashArray="15,10"/>
+        <Line startX="500" startY="400" endX="800" endY="400" stroke="#ffeb3b" strokeWidth="2" strokeDashArray="15,10"/>
+        
+        <!-- Intersection area (100px x 100px) -->
+        <Rectangle x="350" y="350" width="100" height="100" style="-fx-fill: #3a3a3a; -fx-stroke: #555; -fx-stroke-width: 2;"/>
+        
+        <!-- Crosswalks with zebra stripes -->
+        <!-- North crosswalk -->
+        <Rectangle x="357" y="308" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="372" y="308" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="387" y="308" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="402" y="308" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="417" y="308" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="432" y="308" width="10" height="36" style="-fx-fill:white;"/>
+
+        <!-- South crosswalk -->
+        <Rectangle x="357" y="456" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="372" y="456" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="387" y="456" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="402" y="456" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="417" y="456" width="10" height="36" style="-fx-fill:white;"/>
+        <Rectangle x="432" y="456" width="10" height="36" style="-fx-fill:white;"/>
+
+        <!-- East crosswalk -->
+        <Rectangle x="308" y="357" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="308" y="372" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="308" y="387" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="308" y="402" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="308" y="417" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="308" y="432" width="36" height="10" style="-fx-fill:white;"/>
+
+        <!-- West crosswalk -->
+        <Rectangle x="456" y="357" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="456" y="372" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="456" y="387" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="456" y="402" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="456" y="417" width="36" height="10" style="-fx-fill:white;"/>
+        <Rectangle x="456" y="432" width="36" height="10" style="-fx-fill:white;"/>
+
+        
+        <!-- Traffic light poles with realistic design -->
+        <!-- Northwest traffic light (F.N) -->
+        <Rectangle x="315" y="295" width="28" height="45" style="-fx-fill: #444; -fx-arc-width: 12; -fx-arc-height: 12;"/>
+        <Circle fx:id="upRed" centerX="329" centerY="308" radius="6" style="-fx-fill: #cc0000;"/>
+        <Circle fx:id="upGreen" centerX="329" centerY="327" radius="6" style="-fx-fill: #00cc00;"/>
+       
+        <!-- Northeast traffic light (F.E) -->
+        <Rectangle x="457" y="295" width="28" height="45" style="-fx-fill: #444; -fx-arc-width: 12; -fx-arc-height: 12;"/>
+        <Circle fx:id="rightRed" centerX="471" centerY="308" radius="6" style="-fx-fill: #cc0000;"/>
+        <Circle fx:id="rightGreen" centerX="471" centerY="327" radius="6" style="-fx-fill: #00cc00;"/>
+        
+        <!-- Southwest traffic light (F.O) -->
+        <Rectangle x="315" y="460" width="28" height="45" style="-fx-fill: #444; -fx-arc-width: 12; -fx-arc-height: 12;"/>
+        <Circle fx:id="leftRed" centerX="329" centerY="473" radius="6" style="-fx-fill: #cc0000;"/>
+        <Circle fx:id="leftGreen" centerX="329" centerY="492" radius="6" style="-fx-fill: #00cc00;"/>
+        
+        <!-- Southeast traffic light (F.S) -->
+        <Rectangle x="457" y="460" width="28" height="45" style="-fx-fill: #444; -fx-arc-width: 12; -fx-arc-height: 12;"/>
+        <Circle fx:id="downRed" centerX="471" centerY="473" radius="6" style="-fx-fill: #cc0000;"/>
+        <Circle fx:id="downGreen" centerX="471" centerY="492" radius="6" style="-fx-fill: #00cc00;"/>
+ 
+        
+        <!-- Trees (Northwest) -->
+        <Circle centerX="120" centerY="250" radius="12" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="117" y="262" width="6" height="15" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="180" centerY="200" radius="10" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="177" y="210" width="5" height="12" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="250" centerY="280" radius="13" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="247" y="293" width="6" height="16" style="-fx-fill: #8B4513;"/>
+
+        <!-- Trees (Northeast) -->
+        <Circle centerX="600" centerY="200" radius="12" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="597" y="212" width="6" height="15" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="680" centerY="220" radius="11" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="677" y="230" width="5" height="14" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="620" centerY="280" radius="13" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="617" y="293" width="6" height="16" style="-fx-fill: #8B4513;"/>
+
+        <!-- Trees (Southwest) -->
+        <Circle centerX="300" centerY="600" radius="13" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="297" y="612" width="7" height="25" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="80" centerY="500" radius="12" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="77" y="512" width="6" height="15" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="50" centerY="765" radius="18" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="47" y="782" width="8" height="18" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="250" centerY="765" radius="13" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="248" y="777" width="6" height="15" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="150" centerY="550" radius="11" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="147" y="560" width="5" height="17" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="270" centerY="520" radius="13" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="267" y="533" width="6" height="16" style="-fx-fill: #8B4513;"/>
+
+        <!-- Trees (Southeast) -->
+        <Circle centerX="750" centerY="500" radius="12" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="747" y="512" width="8" height="20" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="750" centerY="750" radius="12" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="747" y="762" width="6" height="15" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="550" centerY="500" radius="12" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="547" y="512" width="6" height="15" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="500" centerY="560" radius="11" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="497" y="570" width="5" height="14" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="520" centerY="750" radius="16" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="517" y="765" width="7" height="17" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="700" centerY="570" radius="11" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="697" y="580" width="5" height="14" style="-fx-fill: #8B4513;"/>
+        <Circle centerX="620" centerY="550" radius="13" style="-fx-fill: radial-gradient(center 50% 30%, radius 50%, #0d4d0d, #1a661a, #2a8c2a);"/>
+        <Rectangle x="617" y="563" width="6" height="16" style="-fx-fill: #8B4513;"/>
+
+        <!-- flow direction indicators -->
+        <Text X="370" Y="150" text="↓" style="-fx-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Text X="420" Y="150" text="↑" style="-fx-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Text X="370" Y="650" text="↓" style="-fx-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Text X="420" Y="650" text="↑" style="-fx-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Text X="150" Y="380" text="←" style="-fx-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Text X="150" Y="430" text="→" style="-fx-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Text X="650" Y="380" text="←" style="-fx-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+        <Text x="650" Y="430" text="→" style="-fx-fill: white; -fx-font-size: 16; -fx-font-weight: bold;"/>
+
+    </Pane>
+</StackPane>
